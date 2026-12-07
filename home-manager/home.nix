@@ -103,7 +103,7 @@
   services.syncthing = {
     enable = true;
     tray = {
-      enable = pkgs.stdenv.hostPlatform.isLinux;
+      enable = true;
       package = pkgs.syncthingtray;
     };
 
@@ -124,6 +124,30 @@
           devices = [
             "Lily's MBP"
             "Lily's Desktop (Win)"
+          ];
+        };
+
+        "Youtube" = {
+          path = "~/Videos/Youtube";
+          devices = [
+            "Lily's Desktop (Win)"
+            "Lily's MBP"
+          ];
+        };
+        
+        "Drum Lessons" = {
+          path = "~/Documents/DrumLessons";
+          devices = [
+            "Lily's Desktop (Win)"
+            "Lily's MBP"
+          ];
+        };
+        
+        "Flex Mobility" = {
+          path = "~/Documents/FlexMobility";
+          devices = [
+            "Lily's Desktop (Win)"
+            "Lily's MBP"
           ];
         };
       };

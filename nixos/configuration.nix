@@ -142,6 +142,10 @@
     };
   };
 
+  virtualisation.podman = {
+    enable = true;
+    dockerCompat = true; # Creates a `docker` alias for podman
+  };
 
   # Enable touchpad support (enabled default in most desktopManager).
   # services.xserver.libinput.enable = true;
