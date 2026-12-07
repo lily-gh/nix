@@ -117,16 +117,48 @@
         };
       };
 
-      folders = {
-        "3D Printing" = {
-          id = "b632x-n7nyn";
-          path = "~/Documents/3D Printing";
-          devices = [
-            "Lily's MBP"
-            "Lily's Desktop (Win)"
-          ];
+      folders = [
+        {
+          "3D Printing" = {
+            id = "b632x-n7nyn";
+            path = "~/Documents/3D Printing";
+            devices = [
+              "Lily's MBP"
+              "Lily's Desktop (Win)"
+            ];
+          };
         };
-      };
+
+        {
+          "Youtube" = {
+            path = "~/Videos/Youtube";
+            devices = [
+              "Lily's Desktop (Win)"
+              "Lily's MBP"
+            ];
+          };
+        };
+
+        {
+          "Drum Lessons" = {
+            path = "~/Documents/DrumLessons";
+            devices = [
+              "Lily's Desktop (Win)"
+              "Lily's MBP"
+            ];
+          };
+        };
+        
+        {
+          "Flex Mobility" = {
+            path = "~/Documents/FlexMobility";
+            devices = [
+              "Lily's Desktop (Win)"
+              "Lily's MBP"
+            ];
+          };
+        };
+      ]
     };
   };
 }
